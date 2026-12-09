@@ -2,6 +2,11 @@
 
 PharmaTrack is a software-engineering project for organizing pharmacy inventory and sales workflows. The repository contains the project deliverables and design work produced through an SDLC-oriented academic process.
 
+
+## Figma design preview
+
+![Figma canvas showing the planned pharmacy dashboard screens and workflow](docs/screenshots/figma-overview.png)
+
 ## Project focus
 
 - Pharmacy stock and product management
@@ -21,5 +26,6 @@ Academic software-engineering project/prototype. Review the files under `Project
 
 ## Original project note
 
-# Pharma Track-Pharmacy Stock and Sales Management System _Software Engineering Project
-Pharma Track-Pharmacy Stock and Sales Management System .It's SDLC and Figma design
+# PharmaTrack
+
+A software engineering course project that designs a pharmacy stock and sales management system. The Figma prototype shows the planned interface.
