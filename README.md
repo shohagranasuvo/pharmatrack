@@ -5,6 +5,8 @@ PharmaTrack is a software-engineering project for organizing pharmacy inventory 
 
 ## Figma design preview
 
+![PharmaTrack dashboard mockup with names redacted](docs/screenshots/PharmaTrack-dashboard-preview.png)
+
 ![Figma canvas showing the planned pharmacy dashboard screens and workflow](docs/screenshots/figma-overview.png)
 
 ## Project focus
